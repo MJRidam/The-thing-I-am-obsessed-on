@@ -1,0 +1,68 @@
+body{
+    background-color: black;
+}
+.header{
+    color:white;
+    cursor:default;
+    text-align:center;
+    font-style:italic;
+    font-weight: bold;
+    font-family: serif;
+    font-size: 60px;
+}
+.chess{
+    color:beige;
+    cursor:default;
+    font-style:italic;
+    font-family:serif;
+    text-align:center;
+}
+.pictures{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap: 25px;
+}
+.pictures img{
+    width:300px;
+    border-radius:16px;
+}
+.nav{
+    justify-content: center;
+    display:flex;
+    gap: 20px;
+    background-color:black;
+    padding: 15px;
+}
+.nav a {
+    color:white;
+}
+.nav a:hover{
+    color:beige;
+}
+.contactHead{
+    color:white;
+    text-align: center;
+}
+.contactBody{
+    color: white;
+    text-align:center;
+}
+.contact.html{
+    background-color: black;
+}
+.picContact{
+    display:flex;
+    justify-content:center;
+    gap: 10px;
+}
+.picContact img{
+    width:48px;
+    height: 48px;
+    border-radius:16px;
+}
+.icon{
+    width:32px;
+    height:32px;
+    object-fit:contain;
+}
