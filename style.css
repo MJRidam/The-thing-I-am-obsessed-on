@@ -14,7 +14,7 @@ body{
     color:beige;
     cursor:default;
     font-style:italic;
-    font-family:serif;
+    font-family:'Times New Roman', Times, serif;
     text-align:center;
 }
 .pictures{
@@ -44,12 +44,16 @@ body{
 }
 .contactHead{
     color:white;
+    font-style: italic;
     text-align: center;
     font-size: 60px;
+    font-family: serif;
 }
 .contactBody{
-    color: white;
+    color: beige;
+    font-style: italic;
     text-align:center;
+    font-family:'Times New Roman', Times, serif;
 }
 .contact.html{
     background-color: black;
@@ -68,4 +72,17 @@ body{
     width:32px;
     height:32px;
     object-fit:contain;
+}
+.about{
+    color:white;
+    font-style: italic;
+    text-align: center;
+    font-size: 60px;
+    font-family: serif;
+}
+.essay{
+     color: beige;
+    font-style: italic;
+    text-align:center;
+    font-family:'Times New Roman', Times, serif;
 }
