@@ -1,2 +1,11 @@
 # The-thing-I-am-obsessed-on
-This is a website that has information about the thing I am obsessed on.
+- This is a website that has information about the thing I am obsessed on.
+- I used HTML and CSS to make this website.
+- In my opinion this is the easiest project I have done.
+- There are three pages in my web.
+- Home, About and Contact.
+- The About page was very asy to make.
+- The thing I am obsessed on is Chess.
+- All details of it is in this web.
+- If you want to contact me its in the web only.
+- Go check it out right now.
