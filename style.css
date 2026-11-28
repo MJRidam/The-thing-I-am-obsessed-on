@@ -28,6 +28,8 @@ body{
     border-radius:16px;
 }
 .nav{
+    position:fixed;
+    bottom:0;
     justify-content: center;
     display:flex;
     gap: 20px;
@@ -43,6 +45,7 @@ body{
 .contactHead{
     color:white;
     text-align: center;
+    font-size: 60px;
 }
 .contactBody{
     color: white;
